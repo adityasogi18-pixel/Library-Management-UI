@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #d9f1ff, #bfe4ff, #eaf7ff);
+  min-height: 100vh;
+}
+
+.app {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* 📚 Main Heading */
+.main-heading {
+  font-style: italic;
+  font-size: 44px;
+  color: #0a3d62;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* 🔍 Search Bar */
+.search-bar {
+  padding: 14px;
+  width: 300px;
+  border-radius: 12px;
+  border: none;
+  margin: 0 auto 20px auto; /* centers horizontally */
+  display: block;
+  outline: none;
+  font-size: 15px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}

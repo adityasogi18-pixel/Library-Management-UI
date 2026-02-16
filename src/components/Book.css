@@ -1,0 +1,101 @@
+/* 📘 Book Form */
+.book-form {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin: 25px 0;
+    flex-wrap: wrap;
+  }
+  
+  .book-form input {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    width: 200px;
+    outline: none;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  }
+  
+  .book-form button {
+    padding: 12px 18px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .book-form button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 6px 14px rgba(0, 123, 255, 0.3);
+  }
+  
+  /* 📚 Books Layout */
+  .book-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 25px;
+    padding: 0 20px;
+  }
+  
+  /* 📖 Bigger Book Card */
+  .book-card {
+    width: 220px; /* bigger box */
+    padding: 24px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    box-shadow: 10px 10px 22px rgba(0, 0, 0, 0.15),
+                -8px -8px 18px rgba(255, 255, 255, 0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+  }
+  
+  .book-card:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 12px 12px 26px rgba(0, 0, 0, 0.18),
+                -8px -8px 20px rgba(255, 255, 255, 0.8);
+  }
+  
+  .book-card h3 {
+    margin: 0;
+    color: #0a3d62;
+    font-size: 18px;
+  }
+  
+  .book-card p {
+    margin: 8px 0 14px;
+    color: #34495e;
+    font-size: 14px;
+  }
+  
+  .book-card button {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #ff6b6b;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .book-card button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(255, 107, 107, 0.4);
+  }
+  
+  /* No books text */
+  .no-books {
+    width: 100%;
+    font-style: italic;
+    color: #555;
+    margin-top: 20px;
+    text-align: center;
+  }
+  
